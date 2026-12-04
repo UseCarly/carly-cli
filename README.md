@@ -2,6 +2,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
+> **Booking pages and forms are now part of the [Carly MCP](https://usecarly.com/mcp/).** Connect it once in Claude, ChatGPT or any MCP client, with nothing to install. This CLI keeps working for existing scripts.
+
 **Carly Forms & Bookings** is the existing Carly CLI, expanded to manage forms alongside booking pages. The `carly` command, npm package `carly-ai`, saved credentials and existing MCP tool names stay compatible.
 
 One command registry drives both the shell and `carly mcp`. It covers booking pages and their settings, working-hours schedules, private links, reminders, branding, team routing attributes, booking workflow connections, Calendly imports, forms and form submissions. Calendar, identity, slot and booking reads remain available for these workflows.
